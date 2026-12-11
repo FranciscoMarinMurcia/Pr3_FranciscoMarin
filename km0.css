@@ -3,38 +3,100 @@
     padding: 5px;
     font-family: Arial, sans-serif;
     line-height: 1.5;
+    box-sizing: border-box;
+}
+body{
+    background-color: #1e1e1e;
+    color: #ffffff;
 }
 h1{
     text-align: center;
     color: #bcc1d1;
     background-color: #444c63;
+    padding: 1rem;
+    animation: aparecer 1s ease-in-out;
+}
+h1:hover{
+    background-color: #5b72b8;
 }
 nav{
     display: flex;
     justify-content: center;
     background-color: #6a6e79;
     color: #ffffff;
+    gap: 20px;
 }
-section{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
+
+.introduccion{
+    margin: 20px;
 }
 .informacion{
-    width: 100%;
-    height: 100%;
-    background-color: #6e8bda;
+    padding: 20px;
+    display: flex;
+    gap: 20px;    
+    margin: 20px;
+    animation: aparecer 2s ease-in-out;
+    
+}
+.informacion div{
+    flex: 1;
+    padding: 20px;
+    background-color: #7c91ca;
+    text-align: center;
+}
+.informacion div:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    background-color: #5b72b8;
+    flex:1;
     padding: 20px;
 }
+.foto{
+    display: flex;
+    justify-content: center;
+}
+.foto img{
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
 .modalidades{
-    width: 100%;
-    height: 100%;
     background-color: #7c91ca;
     padding: 20px;
     display: flex;
-    div{
-        width: 50%;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 20px;
+
+}
+.modalidades div{
+        width: 30%;
         padding: 10px;
         background-color: #2d478d;
+        text-align: center;
+        animation : latidoModalidades 1s ease-in-out infinite;
+    }
+footer{
+    text-align: center;
+    background-color: #444c63;
+    color: #ffffff;
+} 
+@keyframes aparecer {
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes latidoModalidades{
+    0%, 100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.05);
     }
 }
