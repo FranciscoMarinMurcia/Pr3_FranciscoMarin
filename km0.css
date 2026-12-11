@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 5px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+h1{
+    text-align: center;
+    color: #bcc1d1;
+    background-color: #444c63;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #6a6e79;
+    color: #ffffff;
+}
+section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.informacion{
+    width: 100%;
+    height: 100%;
+    background-color: #6e8bda;
+    padding: 20px;
+}
+.modalidades{
+    width: 100%;
+    height: 100%;
+    background-color: #7c91ca;
+    padding: 20px;
+    display: flex;
+    div{
+        width: 50%;
+        padding: 10px;
+        background-color: #2d478d;
+    }
+}
